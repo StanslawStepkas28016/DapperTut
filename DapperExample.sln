@@ -1,6 +1,6 @@
 ﻿
 Microsoft Visual Studio Solution File, Format Version 12.00
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DapperTut", "DapperTut\DapperTut.csproj", "{99471C2B-AAAF-483D-B49B-B4A052770228}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DapperExample", "DapperExample\DapperExample.csproj", "{99471C2B-AAAF-483D-B49B-B4A052770228}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
